@@ -11,6 +11,26 @@ Intel wifi card (wifi actually working)
 Sound card should be cx20751/2 (the ssdt is placed there to support this)
 I use 8gbs ram, shouldnt be an issue to have less or more (use atleast 4gb, system on itself uses like 1,5gb's ram)
 
+## What this contains?
+This contains both Debug and Release versions of OpenCore version 1.0.4 with these kexts:
+- AirportItlwm 2.3.0
+- AppleALC 1.9.4
+- BlueToolFixup 2.7.0
+- BrightnessKeys 1.0.3 (bundle version; no short version specified)
+- CpuTscSync 1.1.1
+- DebugEnhancer 1.1.0
+- ECEnabler 1.0.5
+- HibernationFixup 1.5.4
+- IntelBTPatcher 2.4.0
+- IntelBluetoothFirmware 2.4.0
+- IntelMausi 1.0.8
+- Lilu 1.7.0
+- RTCMemoryFixup 1.0.7
+- SMCBatteryManager 1.3.6
+- SMCLightSensor 1.3.6
+- SMCProcessor 1.3.6
+- SMCSuperIO 1.3.6
+
 ## Setup
 
 1. Download Monterey with macrecovery in OpenCore repository
