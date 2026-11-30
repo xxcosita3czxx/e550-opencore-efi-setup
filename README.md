@@ -14,22 +14,35 @@ I use 8gbs ram, shouldnt be an issue to have less or more (use atleast 4gb, syst
 ## What this contains?
 This contains both Debug and Release versions of OpenCore version 1.0.4 with these kexts:
 - AirportItlwm 2.3.0
-- AppleALC 1.9.4
-- BlueToolFixup 2.7.0
+- AppleALC 1.9.8
+- BlueToolFixup 2.7.2
 - BrightnessKeys 1.0.3 (bundle version; no short version specified)
-- CpuTscSync 1.1.1
-- DebugEnhancer 1.1.0
-- ECEnabler 1.0.5
+- CpuTscSync 1.1.2
+- DebugEnhancer 1.1.1 (Only debug version, release version is not included)
+- ECEnabler 1.0.6
 - HibernationFixup 1.5.4
 - IntelBTPatcher 2.4.0
 - IntelBluetoothFirmware 2.4.0
 - IntelMausi 1.0.8
-- Lilu 1.7.0
+- Lilu 1.7.2
 - RTCMemoryFixup 1.0.7
-- SMCBatteryManager 1.3.6
-- SMCLightSensor 1.3.6
-- SMCProcessor 1.3.6
-- SMCSuperIO 1.3.6
+- VirtualSMC 1.3.8
+- SMCBatteryManager 1.3.8
+- SMCLightSensor 1.3.8
+- SMCProcessor 1.3.8
+- SMCSuperIO 1.3.8
+- VoodooGPIO 1.1
+- VoodooI2C 2.9.1
+- VoodooI2CAtmelMXT 1.0
+- VoodooI2CELAN 1.0
+- VoodooI2CFTE 1.0
+- VoodooI2CHID 1.0
+- VoodooPS2Controller 2.3.7
+- VoodooPS2Keyboard 2.3.7
+- VoodooPS2Mouse 2.3.7
+- VoodooPS2Trackpad 2.3.7
+- WhateverGreen 1.7.1
+- USBMap 1.0 (custom built for this laptop)
 
 ## Setup
 
